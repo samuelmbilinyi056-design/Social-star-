@@ -385,33 +385,67 @@ body {
   padding-bottom: 100px;
 }
 
+/* SOCIAL STAR LUXURY APP SECTIONS */
+
 .app-section {
   display: none;
   padding: 25px 15px;
   min-height: 70vh;
   color: #f5e6b8;
+  animation: luxuryFade .4s ease;
 }
 
-.app-section:target {
-  display: block;
-}
-
-#home {
+.app-section.active {
   display: block;
 }
 
 .app-section h2 {
   color: #e5c76b;
-  font-size: 27px;
+  font-family: Georgia, serif;
+  font-size: 29px;
+  margin-bottom: 20px;
+}
+
+.app-section p {
+  color: #c8b98d;
+  line-height: 1.7;
 }
 
 .app-section textarea {
   width: 100%;
-  min-height: 100px;
-  background: #171717;
+  min-height: 120px;
+  background: #151515;
   color: white;
   border: 1px solid #c5a34a;
-  border-radius: 12px;
-  padding: 12px;
-                            }
+  border-radius: 15px;
+  padding: 15px;
+  box-sizing: border-box;
+}
+
+.app-section button {
+  background: linear-gradient(135deg,#f7e29a,#b8860b);
+  color: #111;
+  border: none;
+  border-radius: 25px;
+  padding: 13px 25px;
+  font-weight: bold;
+  margin-top: 15px;
+}
+
+.app-section input[type="file"] {
+  display: block;
+  margin-top: 15px;
+  color: #e5c76b;
+}
+
+@keyframes luxuryFade {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+  }
   
