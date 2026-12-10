@@ -1,1 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090909">
+  <meta name="description" content="SOCIAL STAR - Connect. Share. Shine.">
+  <title>SOCIAL STAR</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
 
+<header class="topbar">
+  <a class="brand" href="#">✦ SOCIAL STAR</a>
+  <span id="userBadge">Connect. Share. Shine.</span>
+</header>
+
+<main>
+  <section id="authView" class="auth card">
+    <div class="star">✦</div>
+    <h1>Welcome to <em>SOCIAL STAR</em></h1>
+    <p>Your world. Your people. Your star.</p>
+
+    <form id="authForm">
+      <input id="email" type="email" placeholder="Email address" required>
+      <input id="password" type="password" minlength="6"
+        placeholder="Password (at least 6 characters)" required>
+      <input id="displayName" placeholder="Your display name (for new accounts)">
+      <div class="actions">
+        <button type="submit">Log in</button>
+        <button type="button" class="secondary" id="signupBtn">
+          Create account
+        </button>
+      </div>
+    </form>
+    <p id="authMessage" class="message"></p>
+  </section>
+
+  <section id="appView" hidden>
+    <nav class="tabs">
+      <button data-tab="feed" class="active">Home</button>
+      <button data-tab="discover">Discover</button>
+      <button data-tab="messages">Messages</button>
+      <button data-tab="profile">Profile</button>
+    </nav>
+
+    <section id="feedTab" class="tab">
+      <div class="card composer">
+        <h2>Share a moment</h2>
+        <textarea id="postText"
+          placeholder="What's happening in your world?"></textarea>
+        <label class="filelabel">
+          Add photo or video
+          <input id="postMedia" type="file" accept="image/*,video/*">
+        </label>
+        <button id="publishBtn">Publish</button>
+        <p id="postStatus" class="muted"></p>
+      </div>
+      <div id="feedList"></div>
+    </section>
+
+    <section id="discoverTab" class="tab" hidden>
+      <div class="card">
+        <h2>Discover people</h2>
+        <input id="userSearch" placeholder="Search by name">
+        <div id="userResults"></div>
+      </div>
+    </section>
+
+    <section id="messagesTab" class="tab" hidden>
+      <div class="card">
+        <h2>Messages</h2>
+        <p>Private messaging will be added in the next development stage.</p>
+      </div>
+    </section>
+
+    <section id="profileTab" class="tab" hidden>
+      <div class="card">
+        <h2>Your profile</h2>
+        <input id="profileName" placeholder="Display name">
+        <textarea id="profileBio" placeholder="About you"></textarea>
+        <button id="saveProfile">Save profile</button>
+        <button id="logoutBtn" class="secondary">Log out</button>
+        <p id="profileStatus"></p>
+      </div>
+      <div id="myPosts"></div>
+    </section>
+  </section>
+</main>
+
+<footer>
+  © <span id="year"></span> SOCIAL STAR · CONNECT. SHARE. SHINE.
+</footer>
+
+<script type="module" src="app.js"></script>
+</body>
+      </html>
