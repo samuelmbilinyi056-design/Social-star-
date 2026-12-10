@@ -449,3 +449,59 @@ body {
   }
   }
   
+/* SOCIAL STAR PREMIUM PROFILE */
+
+#profile {
+  text-align: center;
+}
+
+#profile-content {
+  max-width: 500px;
+  margin: 20px auto;
+  padding: 25px 18px;
+  background: linear-gradient(145deg,#191919,#080808);
+  border: 1px solid #b99643;
+  border-radius: 25px;
+  box-shadow: 0 10px 35px rgba(212,175,55,.13);
+}
+
+#profile-content img {
+  width: 115px;
+  height: 115px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 3px solid #d4af37;
+  padding: 4px;
+}
+
+#profile-content h2,
+#profile-content h3 {
+  color: #e5c76b;
+  font-family: Georgia,serif;
+}
+
+#profile-content p {
+  color: #c5b68c;
+}
+
+.profile-stats {
+  display: flex;
+  justify-content: space-around;
+  margin: 25px 0;
+  padding: 18px 5px;
+  border-top: 1px solid #6f5925;
+  border-bottom: 1px solid #6f5925;
+}
+
+.profile-stats strong {
+  display: block;
+  color: #f2d477;
+  font-size: 20px;
+}
+
+.profile-stats span {
+  color: #aaa;
+  font-size: 11px;
+  letter-spacing: 1px;
+  }
+  
