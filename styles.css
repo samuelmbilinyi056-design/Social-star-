@@ -1,1 +1,315 @@
 
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600;700;800&display=swap');
+
+:root {
+  --black: #080808;
+  --panel: #11100e;
+  --gold: #d9b66c;
+  --light-gold: #f3dfaa;
+  --muted: #a69a82;
+  --border: #493a20;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background:
+    radial-gradient(ellipse at 50% 0%, #30230e 0%, transparent 45%),
+    var(--black);
+  color: #f8f2e5;
+  font-family: Inter, sans-serif;
+  min-height: 100vh;
+}
+
+button, input, textarea {
+  font: inherit;
+}
+
+button {
+  background: linear-gradient(135deg, #f3dfa9, #b58a3e);
+  color: #15100a;
+  border: 1px solid #e8cb86;
+  border-radius: 30px;
+  padding: 13px 23px;
+  font-weight: 800;
+  cursor: pointer;
+  transition: .25s;
+}
+
+button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 20px #d9b66c35;
+}
+
+.secondary {
+  background: #17140e;
+  color: var(--light-gold);
+  border: 1px solid var(--gold);
+}
+
+.topbar {
+  min-height: 76px;
+  padding: 16px 5%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: #080808eF;
+  backdrop-filter: blur(20px);
+  border-bottom: 1px solid #6a5029;
+}
+
+.brand {
+  text-decoration: none;
+  color: var(--light-gold);
+  font-size: 22px;
+  font-weight: 900;
+  letter-spacing: 3px;
+}
+
+#userBadge {
+  color: var(--muted);
+  font-size: 12px;
+}
+
+main {
+  max-width: 850px;
+  margin: 35px auto;
+  padding: 0 17px;
+  min-height: 78vh;
+}
+
+.card {
+  background: linear-gradient(145deg, #17140f, #0e0d0b);
+  border: 1px solid var(--border);
+  border-radius: 22px;
+  padding: 24px;
+  margin-bottom: 22px;
+  box-shadow: 0 15px 45px #0008;
+}
+
+.auth {
+  max-width: 460px;
+  margin: 8vh auto;
+  text-align: center;
+  padding: 38px 28px;
+}
+
+.star {
+  color: var(--gold);
+  font-size: 60px;
+  text-shadow: 0 0 30px #d9b66c65;
+}
+
+.auth h1 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 36px;
+}
+
+.auth h1 em {
+  color: var(--light-gold);
+  font-style: normal;
+}
+
+.auth p {
+  color: var(--muted);
+}
+
+input, textarea {
+  width: 100%;
+  background: #090909;
+  border: 1px solid #514126;
+  border-radius: 14px;
+  padding: 15px;
+  color: white;
+  margin: 8px 0;
+  outline: none;
+}
+
+input:focus, textarea:focus {
+  border-color: var(--gold);
+  box-shadow: 0 0 15px #d9b66c18;
+}
+
+textarea {
+  min-height: 105px;
+  resize: vertical;
+}
+
+.actions {
+  display: flex;
+  gap: 12px;
+  margin-top: 12px;
+}
+
+.actions button {
+  flex: 1;
+}
+
+.tabs {
+  display: flex;
+  gap: 10px;
+  padding: 10px;
+  background: #11100d;
+  border: 1px solid var(--border);
+  border-radius: 40px;
+  margin-bottom: 25px;
+  overflow-x: auto;
+}
+
+.tabs button {
+  flex: 1;
+  background: transparent;
+  border: 0;
+  color: #c6b897;
+  white-space: nowrap;
+  padding: 12px 17px;
+}
+
+.tabs button.active {
+  background: linear-gradient(135deg, #f0d99d, #b88b40);
+  color: #17120a;
+}
+
+.card h2 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 27px;
+  color: var(--light-gold);
+  margin-top: 0;
+}
+
+.filelabel {
+  display: block;
+  color: var(--gold);
+  font-size: 13px;
+  margin: 14px 0;
+}
+
+#publishBtn {
+  min-width: 130px;
+}
+
+#feedList {
+  display: grid;
+  gap: 20px;
+}
+
+.post-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+}
+
+.post-name {
+  color: var(--light-gold);
+  font-weight: 800;
+}
+
+.post-date, .muted {
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.post-body {
+  line-height: 1.8;
+  white-space: pre-wrap;
+  color: #eee5d3;
+}
+
+.post-media {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  border-radius: 17px;
+  border: 1px solid #594527;
+  margin-top: 15px;
+}
+
+.post-actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 17px;
+}
+
+.post-actions button {
+  background: #1c1810;
+  color: var(--light-gold);
+  border: 1px solid #5a4727;
+  padding: 10px 17px;
+}
+
+.comment {
+  border-top: 1px solid #3b301f;
+  padding: 12px 0;
+  color: #e5d6b8;
+  font-size: 13px;
+}
+
+.comment-form {
+  display: flex;
+  gap: 10px;
+}
+
+.comment-form button {
+  padding: 10px 17px;
+}
+
+.user-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-top: 1px solid var(--border);
+  padding: 15px 0;
+}
+
+footer {
+  text-align: center;
+  padding: 25px;
+  color: #8b7956;
+  letter-spacing: 2px;
+  font-size: 10px;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+@media(max-width: 600px) {
+  .topbar {
+    padding: 15px;
+  }
+
+  .brand {
+    font-size: 17px;
+    letter-spacing: 2px;
+  }
+
+  .card {
+    padding: 17px;
+  }
+
+  .tabs {
+    border-radius: 18px;
+  }
+
+  .tabs button {
+    font-size: 12px;
+    padding: 11px;
+  }
+
+  .actions {
+    flex-direction: column;
+  }
+
+  .post-media {
+    aspect-ratio: 16 / 9;
+  }
+                    }
+  
