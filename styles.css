@@ -313,3 +313,75 @@ footer {
   }
                     }
   
+/* SOCIAL STAR - LUXURY NAVIGATION */
+
+.bottom-nav {
+  position: fixed;
+  bottom: 16px;
+  left: 4%;
+  width: 92%;
+  z-index: 9999;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  padding: 13px 5px;
+  background: rgba(12, 12, 12, 0.96);
+  border: 1px solid rgba(212, 175, 55, 0.55);
+  border-radius: 22px;
+  box-shadow: 0 8px 35px rgba(0,0,0,.65),
+              0 0 20px rgba(212,175,55,.12);
+  backdrop-filter: blur(18px);
+}
+
+.nav-item {
+  flex: 1;
+  text-align: center;
+  text-decoration: none;
+  color: #aaa;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 5px;
+  font-family: Arial, sans-serif;
+  transition: .3s ease;
+}
+
+.nav-item span {
+  font-size: 23px;
+  line-height: 1;
+}
+
+.nav-item small {
+  font-size: 10px;
+  letter-spacing: 1px;
+}
+
+.nav-item.active {
+  color: #e5c76b;
+}
+
+.nav-item.active span {
+  text-shadow: 0 0 14px #d4af37;
+}
+
+.nav-item:hover {
+  color: #f5d982;
+  transform: translateY(-3px);
+}
+
+.nav-item.create-btn span {
+  background: linear-gradient(135deg, #f7e29a, #b8860b);
+  color: #090909;
+  width: 43px;
+  height: 43px;
+  border-radius: 15px;
+  display: grid;
+  place-items: center;
+  font-size: 28px;
+  box-shadow: 0 0 18px rgba(212,175,55,.4);
+}
+
+body {
+  padding-bottom: 100px;
+}
+
